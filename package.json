@@ -1,6 +1,6 @@
 {
   "name": "barbe",
-  "version": "3.0.17",
+  "version": "3.0.18",
   "description": "Like mustache, but simple, tiny and fast.",
   "main": "lib/index.js",
   "directories": {
